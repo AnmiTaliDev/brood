@@ -1,0 +1,21 @@
+[package]
+name = "brood"
+version = "0.1.0"
+edition = "2021"
+authors = ["AnmiTaliDev <anmitalidev@nuros.org>"]
+license = "GPL-3.0"
+
+[[bin]]
+name = "brood"
+path = "src/main.rs"
+
+[dependencies]
+tower-lsp = "0.20"
+tokio = { version = "1", features = ["full"] }
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
+dashmap = "5"
+ropey = "1"
+
+[dev-dependencies]
+tokio = { version = "1", features = ["full"] }
